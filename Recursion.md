@@ -85,7 +85,5 @@ Recursion is a good method if you want to write smaller code that otherwise requ
 
 ## Sources
 
-```
 [What on Earth is Recursion? - Computerphile](https://www.youtube.com/watch?v=Mv9NEXX1VHc&ab_channel=Computerphile)
 [Algorithms: Recursion](https://www.youtube.com/watch?v=KEEKn7Me-ms&t=265s&ab_channel=HackerRank)
-```
