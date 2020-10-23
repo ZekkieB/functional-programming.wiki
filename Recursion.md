@@ -24,4 +24,37 @@ const factorial = function(n) {
 };
 ```
 
-In the example above a recursive function with a basecase is shown. 
+In the example above a recursive function with a basecase is shown. \
+
+## Recursion vs Loops
+
+Why would you use recursion over loops you might ask? Because recursion is able to do what loops can't. 
+Imagine you would want to write a program that searches for a file in in one of your many folders and its subfolders. 
+
+![folders](https://i.gyazo.com/05f784712c1fe01368755c2c7fb52593.png)
+
+You would have to write logic for every folder to see if the folder has what you are looking for and to see if it has any subfolders.
+It could look like something like this:
+
+```javascript
+const findFile = function(file) {
+   const folderMain = fs.open("C:/");
+   if(folderMain.files.includes(file){
+      return file
+   }else {
+      for(let i = 0; i < folderMain.folders.length; i++) {
+          const subFoldersOne = fs.open(folderMain.folders[i]);
+          for(let filesSubFoldersOne = 0; subFoldersOne.length < subFoldersOne; filesSubfoldersOne++) {
+               if(subFoldersOne[filesSubFoldersOne].files.includes(file){
+                   return files;
+               }else {
+                   for(let j = 0; j < subFoldersOne.length; j++) {
+                      //repeat for each subfolder
+                   }
+               }
+          }
+      }
+   }
+   
+} 
+```
