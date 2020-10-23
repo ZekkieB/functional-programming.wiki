@@ -70,8 +70,22 @@ const searchFile(file, folder) {
        return file;
    }else {
       for(let i = 0; i < subFolders.length;i++) {
-          searchFile(file, subFolder[i]);
+          searchFile(file, subFolders[i]);
       };
    };
 };
+```
+
+As you can see in the example above, the code is more readable and you're able to re-use the code. 
+Just because you choose to use recursion doesn't mean you're not allowed to use loops. Recursion and loops work very well together. 
+
+## Conclusion
+
+Recursion is a good method if you want to write smaller code that otherwise require nesting of loops. However recursion unlike loops is a pretty heavy task for the computer. So you should consider if your case really needs recursion or not.
+
+## Sources
+
+```
+[What on Earth is Recursion? - Computerphile](https://www.youtube.com/watch?v=Mv9NEXX1VHc&ab_channel=Computerphile)
+[Algorithms: Recursion](https://www.youtube.com/watch?v=KEEKn7Me-ms&t=265s&ab_channel=HackerRank)
 ```
