@@ -40,7 +40,7 @@ It could look like something like this:
 const findFile = function(file) {
    const folderMain = fs.open("C:/");
    if(folderMain.files.includes(file){
-      return file
+      return file;
    }else {
       for(let i = 0; i < folderMain.folders.length; i++) {
           const subFoldersOne = fs.open(folderMain.folders[i]);
@@ -49,12 +49,29 @@ const findFile = function(file) {
                    return files;
                }else {
                    for(let j = 0; j < subFoldersOne.length; j++) {
-                      //repeat for each subfolder
-                   }
-               }
-          }
-      }
-   }
+                      //repeat for each subfolder;
+                   };
+               };
+          };
+      };
+   };
    
-} 
+};
+```
+
+The problem with the above code is that you are going to repeat the code for all the subfolders untill you found the file. This type of programming is going to become unreadable very fast and is not re-usable. Because it solves the problem for a certain folder structure. 
+
+Let's try this with recursion.
+
+```javascript
+const searchFile(file, folder) {
+   const {files, subfolders} = fs.open(folder);
+   if(files.includes(file)) {
+       return file;
+   }else {
+      for(let i = 0; i < subFolders.length;i++) {
+          searchFile(file, subFolder[i]);
+      };
+   };
+};
 ```
