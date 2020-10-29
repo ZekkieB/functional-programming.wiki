@@ -1,7 +1,5 @@
 # The data
 
-## A datum
-
 ```json
 {
     "geboortedatum": "13-01-1994",
