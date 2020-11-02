@@ -1,5 +1,6 @@
 ### Functional programming
 - [Recursion](https://github.com/ZekkieB/functional-programming/wiki/Recursion)
+- [Const vs Immutability](https://github.com/ZekkieB/functional-programming/wiki/Const-vs-Immutability)
 ### Survey data
 - [The data](https://github.com/ZekkieB/functional-programming/wiki/The-actual-data)
 
