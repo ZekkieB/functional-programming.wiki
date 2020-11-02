@@ -39,3 +39,6 @@ output 2: [123,23,24,99,10,12]
 ```
 As you can see, in the above example the original did never change.
 
+## Conclusion
+
+Const makes it possible for numbers and strings to never be modified. It also enables arrays and objects to never change its datatype. But const arrays and objects are still able to have its contents modified. To achieve immutability, you should duplicate arrays and use Javascript's built-in map and filter functions. 
