@@ -1,5 +1,9 @@
 # The concept
 
+## Mindmap
+
+![](https://i.gyazo.com/cdef295b0dd3d4751ad79e0152deb9b6.png)
+
 ## Research Question
 
 "How many parking meters got added trough a year within a certain city"
