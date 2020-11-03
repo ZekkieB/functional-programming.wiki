@@ -4,10 +4,15 @@
 ### Survey data
 - [The data](https://github.com/ZekkieB/functional-programming/wiki/The-actual-data)
 
+### Concept
+
+- [The concept]()
+- [Sketches]()
+
 ### RDW data
 
-***
+
 
 ### D3
 
-***
+
