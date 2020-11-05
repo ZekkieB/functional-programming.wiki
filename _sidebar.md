@@ -7,7 +7,7 @@
 ### Concept
 
 - [The concept](https://github.com/ZekkieB/functional-programming/wiki/The-concept)
-- [Sketches]()
+- [Sketches](https://github.com/ZekkieB/functional-programming/wiki/Sketches)
 
 ### RDW data
 
