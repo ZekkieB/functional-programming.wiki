@@ -6,18 +6,13 @@
 
 ## Research Question
 
-"How many parking meters got added trough a year within a certain city"
+"Does the increase/decrease of cars have an effect on the increase/decrease of parkingmeters"
 Assumption:
 
 _I expect to find a gain in cities that have high work traffic, like Amsterdam, Utrecht and the Hague. Because the Netherlands is trying to discourage people to travel by care and encourage traveling by public transport. One of the reasons is to minimize the pollution above bigger cities._
 
 
 ### Sub questions
-
-- "Does the amount of new car registrations contribute to the increase/decrease of parking meters?"
-Assumption:
-
-_I assume that car use has been increased, so the parking places should naturally increase too. And for that reason, parking meters increases too._
 
 - "Do mobile payments  contribute to increase/decrease of parking meters?"
 
