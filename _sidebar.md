@@ -11,10 +11,6 @@
 - [The concept](https://github.com/ZekkieB/functional-programming/wiki/The-concept)
 - [Sketches](https://github.com/ZekkieB/functional-programming/wiki/Sketches)
 
-### RDW data
-
-
-
 ### D3
 
 
