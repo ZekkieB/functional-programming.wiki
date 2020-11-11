@@ -42,3 +42,7 @@ As you can see, in the above example the original did never change.
 ## Conclusion
 
 Const makes it possible for numbers and strings to never be modified. It also enables arrays and objects to never change its datatype. But const arrays and objects are still able to have its contents modified. To achieve immutability, you should duplicate arrays and use Javascript's built-in map and filter functions. 
+
+## Sources
+- [JavaScript const: Declaring Constants in ES6](https://www.javascripttutorial.net/es6/javascript-const/)
+- [Learning Functional Programming with JavaScript - Anjana Vakil - JSUnconf](https://www.youtube.com/watch?v=e-5obm1G_FY&ab_channel=JSConf)
